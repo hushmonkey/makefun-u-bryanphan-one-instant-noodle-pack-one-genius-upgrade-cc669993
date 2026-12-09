@@ -1,7 +1,8 @@
 # ponytail: one fixed line, stdlib only; no config, no deps
+# Entry: one sentence, <=180 chars, written to /output/entry.txt by main().
 from pathlib import Path
 
-ENTRY = "Drop a knob of salted butter in while it simmers and swirl until glossy, turning thin packet broth into silk-smooth, restaurant-rich soup clinging to every springy strand."
+ENTRY = "Drop a knob of salted butter in while it simmers and swirl until glossy, turning thin packet broth into silk-smooth, restaurant-rich soup that coats every springy strand."
 
 def main() -> None:
     text = ENTRY.strip()
